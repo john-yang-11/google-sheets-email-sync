@@ -2833,5 +2833,19 @@
   "url": "https://go.vansh.nyc/1PR",
   "source": "scan",
   "found_at": "2026-12-03T00:00:00+00:00"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "url": "https://go.vansh.nyc/1Sa",
+  "source": "scan",
+  "found_at": "2026-12-04T00:00:00+00:00"
+ },
+ {
+  "company": "Tesla",
+  "title": "Software Engineer Intern - Robotaxi",
+  "url": "https://www.tesla.com/careers/search/job/291830",
+  "source": "scan",
+  "found_at": "2026-12-04T02:26:35+00:00"
  }
 ]
