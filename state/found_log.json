@@ -3127,5 +3127,40 @@
   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732",
   "source": "scan",
   "found_at": "2026-12-16T19:57:07+00:00"
+ },
+ {
+  "company": "Anduril",
+  "title": "Software Engineer Intern - Connected Warfare",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007",
+  "source": "scan",
+  "found_at": "2026-12-16T21:16:08+00:00"
+ },
+ {
+  "company": "Handshake",
+  "title": "Software Engineer Intern",
+  "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true",
+  "source": "scan",
+  "found_at": "2026-12-17T00:00:00+00:00"
+ },
+ {
+  "company": "Tesla",
+  "title": "Machine Learning Software Engineer Intern - Information Security",
+  "url": "https://www.tesla.com/careers/search/job/293242",
+  "source": "scan",
+  "found_at": "2026-12-17T02:07:20+00:00"
+ },
+ {
+  "company": "Tesla",
+  "title": "Software Engineer Intern - Service Engineering Toolbox Team",
+  "url": "https://www.tesla.com/careers/search/job/293239",
+  "source": "scan",
+  "found_at": "2026-12-17T02:07:21+00:00"
+ },
+ {
+  "company": "Tesla",
+  "title": "Embedded Software Engineer Intern - Silicon Development",
+  "url": "https://www.tesla.com/careers/search/job/289496",
+  "source": "scan",
+  "found_at": "2026-12-17T02:08:54+00:00"
  }
 ]
